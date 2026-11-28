@@ -1,0 +1,10 @@
+# dependencies
+node_modules/
+
+# Build output
+dist/
+.next/
+
+# env 
+.env
+
