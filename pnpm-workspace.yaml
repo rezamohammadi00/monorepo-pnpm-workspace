@@ -5,3 +5,8 @@ packages:
 ignoredBuiltDependencies:
   - sharp
   - unrs-resolver
+
+catalog:
+  typescript: ^6.0.2
+  zod: ^4.6.7
+  "@types/node": ^24.0.0

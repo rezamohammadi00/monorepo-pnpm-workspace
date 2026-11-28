@@ -1,4 +1,4 @@
-import { User } from "@acme/shared";
+import { User, listProductsQuerySchema } from "@acme/shared";
 import Image from "next/image";
 
 export default function Home() {
