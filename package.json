@@ -6,7 +6,9 @@
   "private": true,
   "scripts": {
     "build": "pnpm -r build",
-    "dev": "pnpm --filter @acme/shared build && pnpm -r --parallel dev"
+    "dev": "pnpm --filter @acme/shared build && pnpm -r --parallel dev",
+    "dev:web": "pnpm --filter web dev", 
+    "dev:api": "pnpm --filter api dev"
   },
   "keywords": [],
   "author": "",
