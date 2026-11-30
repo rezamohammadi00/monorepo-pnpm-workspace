@@ -3,9 +3,12 @@
     "target": "ES2022",
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
+
     "declaration": true,
+
     "outDir": "dist",
     "rootDir": "src",
+    
     "strict": true,
     "skipLibCheck": true
   },

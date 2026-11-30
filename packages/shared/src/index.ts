@@ -1,8 +1,3 @@
-export * from "./schemas/product.js";
-export interface User {
-  id: number;
-  name: string;
-  email: string;
-  age: number;
-}
-
+export * from "./schemas/index.js";
+export * from "./types/index.js";
+export * from "./utils/index.js";

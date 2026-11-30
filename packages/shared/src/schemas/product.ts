@@ -1,4 +1,3 @@
-// packages/shared/src/schemas/product.ts
 import { z } from "zod";
 
 export const listProductsQuerySchema = z.object({

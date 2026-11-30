@@ -2,14 +2,15 @@
   "name": "monorepo-pnpm-workspace",
   "version": "1.0.0",
   "private": true,
+  "packageManager": "pnpm@10.33.2",
   "engines": {
     "node": ">=22"
   },
   "scripts": {
     "build": "pnpm -r build",
-    "dev": "pnpm --filter @acme/shared build && pnpm -r --parallel dev",
-    "dev:web": "pnpm --filter @acme/shared build && pnpm --filter web dev",
-    "dev:api": "pnpm --filter @acme/shared build && pnpm --filter api dev"
-  },
-  "packageManager": "pnpm@10.33.2"
+    "start": "pnpm -r --parallel start",
+    "dev": "pnpm -r --parallel dev",
+    "dev:web": "pnpm --parallel --filter \"web...\" dev",
+    "dev:api": "pnpm --parallel --filter \"api...\" dev"
+  }
 }
